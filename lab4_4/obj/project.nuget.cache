@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0cIVGpAphKI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Maksym\\Desktop\\lab4_4\\lab4_4\\lab4_4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Maksym\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
